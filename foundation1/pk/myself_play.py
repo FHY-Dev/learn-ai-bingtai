@@ -38,7 +38,7 @@ class Play:
         '''打印宝可梦列表'''
         No = 1
         for i in lst.copy():
-            print(f'{No}. {i}', end = ' ')
+            print(f'{No}. {i}', end=' ')
             No += 1
         print()
     
@@ -78,9 +78,9 @@ class Play:
         self.you_pokemon_team.extend(you_choice)
         for obj in you_choice:
             self.not_choose_pokemon.remove(obj)
-        print(f'你选择了', end = ' ')
+        print(f'你选择了', end=' ')
         for i in self.you_pokemon_team.copy():
-            print(f'{i}', end = ' ')
+            print(f'{i}', end=' ')
         print('')
         
     def com_choose_pokemon_team(self) -> None:
@@ -91,9 +91,9 @@ class Play:
         for i in range(1,3):
             n = random.choice(range(0, len(self.not_choose_pokemon)))
             self.com_pokemon_team.append(self.not_choose_pokemon.pop(n))
-        print(f'电脑选择了',end = ' ')
+        print(f'电脑选择了',end=' ')
         for i in self.com_pokemon_team.copy():
-            print(f'{i}',end = ' ')
+            print(f'{i}',end=' ')
         print()
 
     def you_choose_pokemon(self) -> None:
@@ -108,7 +108,7 @@ class Play:
         while(1):
             exitgame(n)
             try:
-                n= int(n)
+                n = int(n)
             except:
                 n = input('请确保你的输入为一个数字：')
                 continue
@@ -133,7 +133,7 @@ class Play:
         '''打印技能组'''
         No = 1
         for i in skills.copy():
-            print(f'{No}. {i}',end = ' ')
+            print(f'{No}. {i}',end=' ')
             No += 1
             print()
 
