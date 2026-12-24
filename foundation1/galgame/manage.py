@@ -74,7 +74,7 @@ class Game_manage():
         print(f'请为{self.game.current_target.name}挑选礼物')
         for i in story.GIFT_EFFECTS.keys():
             print(f'{i}', end = ' ')
-        gift = input('你选择：（要返回的话，请输入“返回”或“ return ”）')
+        gift = input('你选择：（要返回的话，请输入“返回”或“return”）')
         while(1):
             try:
                 self.game.current_target.gift_effect(gift)

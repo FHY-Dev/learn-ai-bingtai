@@ -1,6 +1,5 @@
 from __future__ import annotations
 import random
-import time
 
 import myself_pokemon
 from myself_pokemon import Pokemon
